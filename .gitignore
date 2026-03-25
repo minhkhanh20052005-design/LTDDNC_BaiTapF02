@@ -1,0 +1,44 @@
+# ==========================================
+# 1. CÁC THƯ MỤC CỦA IDE VÀ HỆ ĐIỀU HÀNH
+# ==========================================
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 2. MANAGER BACKEND (NODE.JS)
+# ==========================================
+# Bỏ qua thư viện nặng của Node.js
+Manager_Backend/node_modules/
+node_modules/
+
+# Bỏ qua file biến môi trường (chứa khóa bí mật JWT, mật khẩu Email...)
+Manager_Backend/.env
+.env
+
+# Bỏ qua file cơ sở dữ liệu (Không push database thật chứa thông tin user lên mạng)
+Manager_Backend/data/manager.db
+Manager_Backend/data/manager.json
+
+# ==========================================
+# 3. MANAGER APP (FLUTTER / DART)
+# ==========================================
+# Bỏ qua thư mục build (chứa app apk, ipa... cực kì nặng)
+Manager_App/build/
+build/
+
+# Bỏ qua các file bộ nhớ đệm và công cụ nền của Dart
+Manager_App/.dart_tool/
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Bỏ qua các file build tạm của Android và iOS Native
+Manager_App/android/.gradle/
+Manager_App/ios/Pods/
+Manager_App/ios/.symlinks/
+Manager_App/ios/Flutter/Flutter.podspec
+Manager_App/android/app/src/main/res/mipmap-*/
